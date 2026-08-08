@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<title>Pengkondisian/Percabangan</title>
+		<script>
+			let no;
+			for(no=1;no<=10;no+=1){
+				// Dgn Percabangan if
+				// if(no>=7){
+				// 	console.log("Angkot No. "+no+" sdg tdk beroperasi.");
+				// }else{
+				// 	console.log("Angkot No. "+no+" beroperasi dgn baik.");
+				// }
+				(no>=7)?console.log("Angkot No. "+no+" sdg tdk beroperasi."):console.log("Angkot No. "+no+" beroperasi dgn baik.")
+			}
+			console.log("nilai no mnjdi = "+no);
+			let lagi=true;
+			let angka;
+			while(lagi){
+				angka=prompt("Selamat Datang Di Program Pengecek Bilangan Ganjil/Genap.\nSilahkan Masukkan Angka :");
+				if(angka === null || angka.trim() === ""){
+					alert("Anda belum memasukkan sesuatu!");
+					lagi=confirm("Apakah anda ingin mencoba lagi?");
+				}else if(angka%2 === 0){
+					alert(angka+" adalah bilangan GENAP.");
+					lagi=confirm("Apakah anda ingin mencoba lagi?");
+				}else if(angka%2 === 1){
+					alert(angka+" adalah bilangan GANJIL.");
+					lagi=confirm("Apakah anda ingin mencoba lagi?");
+				}else{
+					alert("Yang anda masukkan adalah bukan angka!");
+					lagi=confirm("Apakah anda ingin mencoba lagi?");
+				}
+			}
+			console.log("");
+			console.log("Angka = "+angka);
+			console.log("");
+			let jmlhBecak=10;
+			let becakBeroperasi=6;
+			let noBecakLembur=8;
+			let noBecak=1;
+			for(noBecak;noBecak<=jmlhBecak;noBecak+=1){
+				if(noBecak===noBecakLembur){
+					console.log("Becak No. "+noBecak+" sdg lembur.");
+				}else if(noBecak>becakBeroperasi){
+					console.log("Becak No. "+noBecak+" sdg tdk beroperasi.");
+				}else{
+					console.log("Becak No. "+noBecak+" beroperasi dgn baik.");
+				}
+			}
+		</script>
+	</head>
+	<body>
+		<h1>Pengkondisian/Percabangan</h1>
+		Keyword Pengkondisian/Percabangan :<br>
+		<ul>
+			<li>if</li>
+			<li>if/else</li>
+			<li>if/else if/else</li>
+			<li>switch</li>
+		</ul>
+		Struktur Pengkondisian/Percabangan if else :<br><br>
+		<img src="StrukturIfElse.png" width="400"><hr>
+		Struktur Pengkondisian/Percabangan else if :<br><br>
+		<img src="StrukturElseIf.png" width="400"><br>
+		<h2>Atau</h2>
+		<img src="StrukturElseIf2.png" width="400"><br>
+	</body>
+</html>

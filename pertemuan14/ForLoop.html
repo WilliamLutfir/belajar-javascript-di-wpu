@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<title>For Loop</title>
+		<script>
+			let i;
+			for(i=1;i<=10;i+=1){
+				console.log("Halo Sobat! "+i);
+			}
+			console.log("nilai i mnjdi = "+i);
+			console.log("");
+			let no;
+			for(no=1;no<=10;no+=1){
+				// Dgn Percabangan if
+				// if(no>=7){
+				// 	console.log("Angkot No. "+no+" sdg tdk beroperasi.");
+				// }else{
+				// 	console.log("Angkot No. "+no+" beroperasi dgn baik.");
+				// }
+				(no>=7)?console.log("Angkot No. "+no+" sdg tdk beroperasi."):console.log("Angkot No. "+no+" beroperasi dgn baik.")
+			}
+			console.log("nilai no mnjdi = "+no);
+			console.log("");
+			let jmlhBecak=10;
+			let becakBeroperasi=5;
+			let noBecak=1;
+			for(noBecak;noBecak<=becakBeroperasi;noBecak+=1){
+				console.log("Becak No. "+noBecak+" beroperasi dgn baik.");
+			}
+			while(noBecak<=jmlhBecak){
+				console.log("Becak No. "+noBecak+" sdg tdk beroperasi.");
+				noBecak+=1;
+			}
+		</script>
+	</head>
+	<body>
+		<h1>For Loop</h1>
+		Struktur Dari For Loop :<br><br>
+		<img src="StrukturForLoop.png" width="500">
+	</body>
+</html>

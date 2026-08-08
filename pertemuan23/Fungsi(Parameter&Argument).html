@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Fungsi (Parameter & Argument)</title>
+	</head>
+	<body>
+		<h1>Fungsi (Parameter & Argument)</h1>
+		<h2>Parameter</h2>
+		"Variabel yg ditulis di dlm kurung pd saat fungsi dibuat, yg akan digunakan utk menampung nilai yg dikirimkn saat fungsi dipanggil."
+		<h2>Argument</h2>
+		"Nilai yg dikirimkn ke parameter saat fungsi dipanggil."<br><br>
+		<img src="Parameter&Argument.png" width="450">
+		<script>
+			function Tambah(x,y){
+				return x+y;
+			}
+			function Kali(x,y){
+				return x*y;
+			}
+			let a=10,b=20,hasil=Tambah(2,3);
+			console.log("2 + 3 = "+Tambah(2,3));
+			console.log("2 + 3 = "+hasil);
+			console.log(a+" + "+b+" = "+Tambah(a,b));
+			a=parseInt(prompt("Silahkan Masukkan Nilai 1 :"));
+			b=parseInt(prompt("Silahkan Masukkan Nilai 2 :"));
+			console.log(a+" + "+b+" = "+(hasil=Tambah(a,b)));
+			alert("Penjumlahan :\n"+a+" + "+b+" = "+(hasil=Tambah(a,b)));
+			console.log("("+a+"*2) + ("+b+"*2) = "+(hasil=Tambah(a*2,b*2)));
+			console.log("(1+2) * (3+4) = "+(hasil=Kali(Tambah(1,2),Tambah(3,4))));
+		</script>
+		<h2>Bagaimana Jika Parameter & Argument-nya Tdk Sesuai?</h2>
+		"Jika parameter lebih sedikit dari argument, maka argument kelebihannya akan diabaikan (Spesifik utk bahasa Javascript)."<br><br>
+		<img src="ArgumentLbhBsrDrParameter.png" width="450"><br><br>
+		<script>
+			console.log("Argument(5,10,20) -> 5 + 10 = "+(hasil=Tambah(5,10,20)));
+		</script>
+		"Jika parameter lebih banyak dari argument, maka parameter kelebihannya akan diisi dengan nilai undefined"<br><br>
+		<img src="ParameterLbhBsrDrArgument.png" width="450">
+		<script>
+			let lima=5,sepuluh=10,satu=1;
+			console.log("satu = "+satu);
+			function TigaParameter(x,y,z){
+				satu=z;
+				return x+y;
+			}
+			console.log("Argument(5,10) -> 5 + 10 = "+(hasil=TigaParameter(lima,sepuluh)));
+		</script>
+		<h2>Arguments</h2>
+		"Array yg berisi nilai yg dikirimkn saat fungsi dipanggil."<br>
+		"Arguments termasuk pseudo array (tdk terlihat, tetapi ada)."<br>
+		<script>
+			function Argumentz(){
+				return arguments;
+			}
+			console.log(hasil=Argumentz(5,10,20,"Hai",true));
+			hasil=0;
+			function Tambah2(){
+				for(let i=0;i<arguments.length;i+=1){
+					hasil+=arguments[i];
+				}
+				return hasil;
+			}
+			console.log(Tambah2(1,2,3,4,5,6,7,8,9));
+		</script>
+	</body>
+</html>

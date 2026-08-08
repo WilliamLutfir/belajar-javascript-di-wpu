@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Manipulasi Larik</title>
+		<script>
+			console.log("1. Menambah elemen pd larik");
+			let larik=['a',1,true],larik2=[],larik3=[],angka=[1,2,3,4,5,6,7,8,9],angka3=[1,3,2,5,4,7,6,9,8],angka4=[1,3,2,5,4,7,6,9,8,10,20],i,larikDeklar=[];
+			console.log("===Menampilkan larik dlm bentuk object===")
+			console.log(larik);
+			console.log("===Menampilkan elemen pd larik dgn index===");
+			console.log("larik[0] = "+larik[0]);
+			console.log("larik[1] = "+larik[1]);
+			console.log("larik[2] = "+larik[2]);
+			console.log("===Menambahkan elemen pd larik dgn index===");
+			larik2[0]="William";
+			larik2[1]="Lutfi";
+			larik2[3]="Rahman";
+			console.log(larik2);
+			console.log("2. Menghapus elemen pd larik dgn nilai undefined");
+			larik2=["William","Lutfi","Rahman"];
+			console.log(larik2);
+			larik2[2]=undefined;
+			console.log(larik2);
+			console.log("3. Menampilkan elemen pd larik dgn perulangan");
+			larik2=["William","Lutfi","Rahman","Harjo"];
+			console.log(larik2);
+			for(i=0;i<larik2.length;i+=1){
+				console.log("Mahasiswa ke-"+(i+1)+" = "+larik2[i]);}
+			console.log("");
+			console.log("---Method Pd Larik---");
+			console.log("1) .join() (tdk merubah nilai/me-return dari larik2)");
+			console.log(larik2);
+			console.log(larik2.join());
+			console.log(larik2.join(' -> '));
+			console.log(larik2);
+			console.log("");
+			console.log("2) .push() & .pop() (Manipulasi elemen terakhir, akan merubah nilai/me-return dari larik2)");
+			console.log(larik2);
+			console.log("");
+			console.log("larik2.push(\"Willy\",\"Will\")");
+			larik2.push("Willy","Will");
+			console.log(larik2.join(' -> '));
+			console.log(larik2);
+			console.log("");
+			console.log("larik2.pop() 2x");
+			larik2.pop();
+			larik2.pop();
+			console.log(larik2.join(' -> '));
+			console.log(larik2);
+			console.log("");
+			console.log("3) .unshift() & .shift() (Manipulasi elemen awal, akan merubah nilai/me-return dari larik2)");
+			console.log(larik2);
+			console.log("");
+			console.log("larik2.unshift(\"Willy\",\"Will\")");
+			larik2.unshift("Willy","Will");
+			console.log(larik2.join(' -> '));
+			console.log(larik2);
+			console.log("");
+			console.log("larik2.shift()");
+			larik2.shift();
+			console.log(larik2.join(' -> '));
+			console.log(larik2);
+			console.log("");
+			console.log("4) .splice() (akan merubah nilai/me-return dari larik2)");
+			larik2=["William","Lutfi","Rahman","Harjo"];
+			console.log(larik2);
+			console.log("");
+			// .splice(indexAwl, mauDihapusBrp, elemenBaru, elemenBaru2, ...);
+			console.log(".splice(indexAwl, mauDihapusBrp, elemenBaru, elemenBaru2, ...)");
+			larik2.splice(1,0,"Willy","Will");
+			console.log("larik2.splice(1,0,\"Willy\",\"Will\")");
+			console.log(larik2.join(' -> '));
+			console.log(larik2);
+			console.log("");
+			console.log("larik2.splice(1,2,\"Lupi\",\"lutfir\")");
+			larik2.splice(1,2,"Lupi","lutfir");
+			console.log(larik2.join(' -> '));
+			console.log(larik2);
+			console.log("");
+			console.log("5) .slice() (tdk merubah nilai/me-return dari larik2)");
+			larik2=["William","Lutfi","Rahman","Harjo"];
+			console.log(larik2);
+			// .slice(indexAwl, indexAkhir);
+			console.log("");
+			console.log(".slice(indexAwl, indexAkhir)");
+			console.log("");
+			console.log("===Slice kemudian di-assign ke larik baru (tdk merubah nilai/me-return dari larik2)===");
+			console.log("larik3=larik2.slice(1, 3)");
+			larik3=larik2.slice(1, 3);
+			console.log(larik3.join(' -> '));
+			console.log(larik3);
+			console.log("");
+			console.log(larik2.join(' -> '));
+			console.log(larik2);
+			console.log("");
+			console.log("===Slice kemudian tdk di-assign ke larik baru (tdk merubah nilai/me-return dari larik2)===");
+			console.log("larik2.slice(1, 3)");
+			console.log(larik2.slice(1, 3));
+			console.log("");
+			console.log(larik2.join(' -> '));
+			console.log(larik2);
+			console.log("");
+			console.log("6) .forEach()");
+			console.log(angka);
+			angka.forEach(function(e){console.log(e);});
+			console.log("");
+			console.log(larik2);
+			larik2.forEach(function(e,i){console.log("Mahasiswa ke-"+(i+1)+" adalah "+e);});
+			console.log("");
+			console.log("7) .map() (perulangan larik yg me-return nilai, & bisa di-assign ke suatu variabel/dlm bentuk ekspresi)");
+			console.log(angka);
+			let angka2=angka.map(function(e){return e*2;});
+			console.log("");
+			console.log(angka2);
+			console.log(angka2.join('-'));
+			console.log("");
+			console.log("Perulangan larik .map(), ada parameter i!");
+			angka.map(function(e,i){console.log("index "+i+" adalah "+e);}); // .map(), ada parameter i
+			console.log("");
+			console.log("Perulangan larik .forEach() yg di-setel bisa me-return nilai, & bisa di-assign ke suatu variabel yg telah di deklarasi terlebih dahulu");
+			angka.forEach(function(e){return larikDeklar.push(e*2);});
+			console.log("larikDeklar = "+larikDeklar);
+			console.log("");
+			console.log("8) .sort() (akan merubah nilai/me-return dari larik angka3)");
+			console.log("angka3 awl     = "+angka3);
+			console.log("angka3.sort()  = "+angka3.sort());
+			console.log("angka3 sesudah = "+angka3);
+			console.log("");
+			console.log("angka4 awl      = "+angka4);
+			console.log("angka4.sort(f)  = "+angka4.sort(function(c,d){return c-d;}));
+			console.log("angka4.sort(f)  = "+angka4.sort(function(c,d){return d-c;}));
+			console.log("angka4 sesudah  = "+angka4);
+			console.log("");
+			console.log("9) .filter() (akan me-return banyak nilai/dlm bentuk larik)");
+			angka4=[1,3,2,5,4,7,6,9,8,10,20];
+			console.log(angka4);
+			cari5=angka4.filter(function(x){return x==5;});
+			console.log("");
+			console.log("cari5 :");
+			console.log(cari5);
+			cari11=angka4.filter(function(x){return x==11;});
+			console.log("cari11 :");
+			console.log(cari11);
+			cariLbhBsrDr5=angka4.filter(function(x){return x>5;});
+			console.log("cari > 5 :");
+			console.log(cariLbhBsrDr5);
+			console.log("");
+			console.log("10) .find() (akan me-return hanya satu nilai/tdk dlm bentuk larik)");
+			console.log("");
+			cariLbhBsrDr7=angka4.find(function(x){return x>7;});
+			console.log("cari > 7 :");
+			console.log(cariLbhBsrDr7);
+		</script>
+	</head>
+	<body>
+		<h1>Manipulasi Larik</h1>
+		<ul>
+			<li>Menambah elemen pd larik.</li>
+			<li>Menghapus elemen pd larik.</li>
+			<li>Menampilkan seluruh isi larik.</li>
+		</ul>
+		<h2>Method Larik</h2>
+		<ul>
+			<li>.length</li>
+			<li>.join()</li>
+			<li>.push() ; .pop() ; .unshift() ; .shift()</li>
+			<li>.slice() ; .splice()</li>
+			<li>.foEach() ; .map()</li>
+			<li>.sort()</li>
+			<li>.filter() ; .find()</li>
+		</ul>
+		Pelajari Method Larik Lebih Lanjut Di :<br>
+		<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array" target="_blank"><button>Klik Disini!</button></a>
+		
+	</body>
+</html>

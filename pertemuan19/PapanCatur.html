@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<title>Papan Catur</title>
+		<script>
+			let a,b,c,d;
+			let n=10;
+			let wdh="",wdh2="";
+			// Tipe-1
+			for(a=1;a<=n;a+=1){	
+				if(a%2===0){
+					for(b=1;b<=n;b+=1){
+						(b%2===0)?wdh+='#':wdh+=' '
+					}
+				}else{
+					for(b=1;b<=n;b+=1){
+						(b%2===0)?wdh+=' ':wdh+='#'
+					}
+				}
+				wdh+='\n';
+			}
+			// Tipe-2
+			for(c=1;c<=n;c+=1){	
+				if(c%2===0){
+					for(d=1;d<=n;d+=1){
+						(d%2===0)?wdh2+=' ':wdh2+='#'
+					}
+				}else{
+					for(d=1;d<=n;d+=1){
+						(d%2===0)?wdh2+='#':wdh2+=' '
+					}
+				}
+				wdh2+='\n';
+			}
+			console.log(wdh);
+			console.log('');
+			console.log(wdh2);
+		</script>
+	</head>
+	<body>
+		<h1>Papan Catur</h1>
+	</body>
+</html>

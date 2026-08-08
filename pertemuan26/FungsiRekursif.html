@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Fungsi Rekursif</title>
+	</head>
+	<body>
+		<h1>Fungsi Rekursif (Rekursi/Recursion)</h1>
+		"Sebuah fungsi yg memanggil dirinya sendiri."<br><br>
+		<img src="DiagramRekursif.png" width="450"><br>
+		"Fungsi rekursif bisa melakukan layaknya perulangan, syaratnya harus bisa berakhir dan menghasilkan nilai."<br>
+		"Semua perulangan bisa dibuat rekursif, tapi tdk sebaliknya."
+		<h2>Base Case</h2>
+		"Kondisi akhir dari rekursif yg menghasilkn nilai."<br>
+		<img src="BaseCase.png" width="450"><br>
+		<script>
+			function Rekursif(n){
+				// if(n===0)return;
+				// console.log(n);
+				// Rekursif(n-1);
+				// ================
+				if(n===0){
+					return;
+				}else{
+					console.log(n);
+					Rekursif(n-1);
+				}
+			}
+			Rekursif(10);
+		</script>
+		<h2>Faktorial</h2>
+		"Fungsi rekursif biasanya digunakan utk mencari faktorial."<br><br>
+		<img src="Faktorial.png" width="450"><br><br>
+		<img src="LoopingVSRekursif.png" width="450">
+		<script>
+			function Faktorial(i){
+				if(i===0){
+					return 1;
+				} else{
+					return i*Faktorial(i-1);
+				}
+			}
+			console.log("");
+			console.log("5! = "+Faktorial(5));
+		</script>
+		<h2>Implementasi Rekursif</h2>
+		<ul>
+			<li>Menggantikn Looping.</li>
+			<li>Deret Fibonacci.</li>
+			<li>Pencarian & penelusuran pd struktur data list & tree.</li>
+			<li>Bahasa pemrograman yg tdk memiliki perulangan (Haskell, Erlang, Prolog, dll).</li>
+			<li>dll.</li>
+		</ul>
+	</body>
+</html>

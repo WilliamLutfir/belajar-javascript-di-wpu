@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Game Batu,Gunting,Kertas</title>
+		<script>
+			let pemain,komp,hasil,ulang=true;
+			while(ulang){
+				// Mengambil masukan pemain
+				pemain=prompt("Selamat Datang Di Game Batu,Gunting,Kertas!\nSilahkan Ketik Pilihan-mu :\ngunting, batu, kertas");
+				(pemain === null)? pemain="":pemain=pemain.toLowerCase()
+
+				// Mengambil pilihan komputer
+				// Akan membangkitkan bilangan acak
+				komp=Math.random(); // Utk membangkitkan nilai random dari 0-1 (bilangan berkoma)
+				if(komp<0.3){
+					komp="batu";
+				}else if(komp>=0.3&&komp<0.6){
+					komp="gunting";
+				}else{
+					komp="kertas";
+				}
+
+				// Menentukan aturan game batu,gunting,kertas
+				if(pemain.trim() === ""){
+					alert("Anda belum memasukkan sesuatu!");
+					ulang=confirm("Apakah anda ingin mencoba lagi?");
+				}else if(pemain==komp){
+					hasil="SERI!";
+				}else if(pemain=="batu"){
+					// if(komp=="gunting"){
+					// 	hasil="MENANG!";
+					// }else{
+					// 	hasil="KALAH!";
+					// }
+					hasil=(komp=="gunting")? "MENANG!":"KALAH!";
+				}else if(pemain=="gunting"){
+					hasil=(komp=="kertas")? "MENANG!":"KALAH!";
+				}else if(pemain=="kertas"){
+					hasil=(komp=="batu")? "MENANG!":"KALAH!";
+				}else{
+					alert("Anda memasukkan pilihan yang salah!");
+					ulang=confirm("Apakah anda ingin mencoba lagi?");
+				}
+
+				// Menampilkan hasil
+				if(hasil=="MENANG!"){
+					alert("Pilihan kamu "+pemain+".\nPilihan komputer "+komp+".\n\nSelamat anda "+hasil);
+					ulang=confirm("Apakah anda ingin main lagi?");
+				}else if(hasil=="KALAH!"){
+					alert("Pilihan kamu "+pemain+".\nPilihan komputer "+komp+".\n\nMaaf anda "+hasil);
+					ulang=confirm("Apakah anda ingin main lagi?");
+				}else if(hasil=="SERI!"){
+					alert("Pilihan kamu "+pemain+".\nPilihan komputer "+komp+".\n\nHasilnya "+hasil);
+					ulang=confirm("Apakah anda ingin main lagi?");
+				}
+			}
+			(pemain.trim() === "")? alert("Terima Kasih Sudah Berkunjung :)"):alert("Terima Kasih Sudah Bermain, Sampai Jumpa Lagi :D")
+		</script>
+	</head>
+	<body>
+		<h1>Game Batu,Gunting,Kertas</h1>
+	</body>
+</html>

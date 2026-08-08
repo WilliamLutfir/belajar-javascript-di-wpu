@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Fungsi</title>
+		<script>
+			let nama="William Lutfi";
+			console.log(nama.charAt(6));
+			let acak=Math.random();
+			console.log(acak);
+		</script>
+	</head>
+	<body>
+		<h1>Fungsi</h1>
+		"Fungsi adalah kunci utama pd Javascript, yang membuat Javascript sangat powerfull - <b>Douglas Crockford (Jagoan Javascript)</b>."<br><br>
+		Dlm bahasa pemrograman lain, kita mengenal istilah :
+		<ul>
+			<li>Method.</li>
+			<li>Class.</li>
+			<li>Constructor.</li>
+			<li>Module.</li>
+		</ul>
+		Pd Javascript, semua hal diatas dpt dilakukan hanya dgn 'fungsi' saja.
+		<h1>Definisi Fungsi</h1>
+		<ul>
+			<li>Fungsi adalah sebuah sub-program/sub-routine yg dpt dipanggil di bagian lain pd program.</li>
+			<li>Merupakan struktur dasar pembentuk dari Javascript (Fundamental Building Blocks).</li>
+			<li>Disebut juga sbg prosedur (kumpulan statement utk melakukan tugas/menghitung sebuah nilai).</li>
+			<li>Utk dpt menggunakannya, harus membuat terlebih dahulu fungsi tsb, lalu memanggilnya (ada juga fungsi yg sudah dibuatkn oleh bahasa Javascript, jdi tinggal memanggilnya saja).</li>
+			<li>Termasuk kedlm First-Class Object.</li>
+		</ul>
+		<h1>Kenapa Butuh Fungsi?</h1>
+		<ul>
+			<li>Reusability (DRY:Do not Repeat Yourself).</li>
+			<li>Dekomposisi/Abstraksi - utk menyembunyikan kekompleksitas program yg dibuat.</li>
+			<li>Modularitas</li>
+		</ul>
+		<h1>Kategori Fungsi</h1>
+		<ul>
+			<li>Built-in Function - Fungsi yg telah dibuatkn oleh bahasa Javascript.</li>
+			<li>User-Defined Function - Fungsi yg dibuat oleh programmer.</li>
+		</ul>
+		<h1>Built-in Function</h1>
+		<ul>
+			<li>Fungsi yg telah disediakn/dibuat oleh bahasa Javascript.</li>
+			<li>Hanya tinggal memanggilnya saja.</li>
+			<li>Contohnya : alert(); confirm(); prompt();</li>
+			<li>Dan masih banyak yg lainnya.</li>
+		</ul>
+		<h1>Built-in Function:String</h1>
+		<ul>
+			<li>charAt(); slice(); split(); toString(); toLowerCase(); toUpperCase(); ...</li>
+			<li>https://www.w3schools.com/jsref/jsref obj string.asp</li>
+		</ul>
+		<h1>Built-in Function:Math</h1>
+		<ul>
+			<li>sin(); cos(); tan(); random(); round(); floor(); ceil(); log(); ...</li>
+			<li>Masih banyak lgi built-in function yg lainnya.</li>
+		</ul>
+		<h1>User-Defined Function</h1>
+		<ul>
+			<li>Fungsi yg dibuat oleh programmer.</li>
+			<li>Menggunakan keyword <em>function</em>.</li>
+			<li>Nama dari fungsi (optional-bisa saja tanpa nama).</li>
+			<li>Parameter/Argumen/Bahan baku.</li>
+			<li>Parameter disimpan didlm tanda kurung ().</li>
+			<li>Parameter boleh ada/tdk ada, dan boleh lebih dari satu.</li>
+			<li>Jika parameter lebih dari 1, dipisahkn oleh tanda koma (,).</li>
+			<li>Function body, dibungkus dgn tanda kurung kurawal {}.</li>
+			<li>Dpt mengembalikan nilai (return value)/bisa juga tdk mengembalikn nilai.</li>
+		</ul>
+		<h1>Membuat User-Defined Function</h1>
+		<ul>
+			<li>Dgn deklarasi/function declaration.</li>
+			<li>Dgn ekspresi/function expression.</li>
+		</ul>
+		<h1>Function Declaration</h1>
+		Contoh :<br>
+		<img src="DeklarasiFungsi.png" width="400">
+		<script>
+			let total;
+			function Penjumlahan(x,y) {
+				return total=x+y;
+			}
+			console.log(Penjumlahan(5,6));
+		</script>
+		<h1>Function Expression</h1>
+		Contoh :<br>
+		<img src="EkspresiFungsi.png" width="400">
+		<script>
+			let Pengurangan=function(a,b){
+				return total=a-b;
+			}
+			console.log(Pengurangan);
+		</script>
+		<h1>Struktur Dari Fungsi</h1>
+		<img src="StrukturFungsi.png" width="400">
+		<h1>Memanggil/Menjalankan Fungsi</h1>
+		Contoh :<br>
+		<img src="PanggilFungsi.png" width="650">
+		<h1>Apa Selanjutnya?</h1>
+		<ul>
+			<li>Pendlmn Ttg User-Defined Function.</li>
+			<li>Function Declaration VS Function Expression.</li>
+			<li>Pendlmn Ttg Parameter/Argumen.</li>
+			<li>Pendlmn Ttg Return Value.</li>
+			<li>Scope.</li>
+			<li>Refactoring - bagaimana cara yg efektif menuliskn kode program.</li>
+			<li>Hoisting - konsep bagaimna perilaku dari interpreter Javascript dlm membaca baris program.</li>
+			<li>Closure - terkait dgn Function Expression, bagaimana menggunakn Function Expression yg lebih kompleks.</li>
+			<li>Recursion - fungsi yg memanggil dirinya sendiri.</li>
+		</ul>
+	</body>
+</html>

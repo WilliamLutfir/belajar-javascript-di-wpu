@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<title>Popup Box</title>
+		<script>
+			//alert("Ini adalah alert!");
+			//alert("Ini juga alert!");
+			//alert("Halo");
+			//alert("Nama");
+			//alert("Saya");
+			//alert("William Lutfi");
+			let nama = prompt("Masukkan Nama Kamu :");
+			alert("Nama Kamu Adalah "+"'"+nama+"'.");
+			console.log("Nama Dia Adalah "+"'"+nama+"'.");
+			let konfirm = confirm("Apakah Kamu Yakin?");
+			// alert("konfirm = "+konfirm);
+			console.log("konfirm = "+konfirm);
+			// if(konfirm === true){
+			// 	alert("Kamu Menekan OK!");
+			// } else{
+			// 	alert("Kamu Menekan Cancel!");
+			// }
+			(konfirm === true)?alert("Kamu Menekan OK!"):alert("Kamu Menekan Cancel!")
+		</script>
+	</head>
+	<body>
+		<h1>Popup Box/Dialog Box</h1>
+		"Popup Box/Dialog Box adalah sebuah window kecil pd browser yg dpt dimunculkn sbg alat interaksi yg digunakan agar user dpt berdialog dgn halaman web."<br><br>
+		Terdpt 3 jenis popup box pd JavaScript :
+		<ol>
+			<li>alert</li>
+			<li>prompt</li>
+			<li>confirm</li>
+		</ol>
+		<h2>alert</h2>
+		Contoh :<br>
+		alert("Ini adalah alert!");
+		<h2>prompt</h2>
+		"Popup/fungsi prompt akan mengambil/mengembalikan nilai yg dimasukkan pd text box."<br>
+		Utk dpt mengambil nilai yg dimasukkan pd text box, fungsi prompt(); harus dimasukkan kedlm suatu variabel.<br><br>
+		Contoh :<br>
+		prompt("Masukkan Nama Kamu :");
+		<h2>confirm</h2>
+		"Popup confirm digunakn utk meminta konfirmasi dari user."<br>
+		"Pd popup confirm, terdpt 2 tombol 'Cancel' & 'OK', dmna kedua tombol ini dpt dimanipulasi apa yg akan terjadi jika user mengklik tombol 'Cancel' ataupun 'OK'."<br>
+		"Popup/fungsi confirm juga akan mengembalikan nilai, yaitu nilai boolean, 'true' atau 'false'."<br>
+		"'true' jika mengklik tombol 'OK', dan 'false' jika mengklik tombol 'Cancel'."<br><br>
+		Contoh :<br>
+		confirm("Apakah Kamu Yakin?");
+	</body>
+</html>

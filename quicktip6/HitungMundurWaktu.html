@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Program Hitung Mundur Waktu</title>
+		<style>
+			body{
+				margin: 0;
+				font-family: sans-serif;
+			}
+			h1,h2,h3{
+				text-align: center;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Program Hitung Mundur Waktu</h1><br>
+		<h2>Hitung Mundur Waktu Untuk Ulang Tahunku Di Tahun 2024 :</h2>
+		<h1 style="user-select: none;"></h1>
+		
+	</body>
+	<script>
+		const waktuUltah=new Date('June 26, 2024 00:00:00').getTime();
+		
+		const HitungMundur=setInterval(function(){
+			const waktuSekarang=new Date().getTime(); // .getTime() mirip seperti fungsi time() pd PHP, yaitu merupakan detik yang sudah berlalu sejak 1 Januari 1970. Jika pd PHP satuannya adalah (detik), pd JavaScript satuannya adalah (mili detik).
+			const selisih=waktuUltah-waktuSekarang;
+			const hari=Math.floor(selisih/(1000*60*60*24)); // total ini adalah 1 hari
+							            // 1000->1detik, 1detik*60->1menit, 1menit*60->1jam, 1jam*24 ->1hari
+			const jam=Math.floor((selisih%(1000*60*60*24))/(1000*60*60)); // total ini adalah 1 jam
+							   // eksekusi aritmatika dimulai dari kiri ke kanan
+			const menit=Math.floor((selisih%(1000*60*60))/(1000*60)); // total ini adalah 1 menit
+			const detik=Math.floor((selisih%(1000*60))/(1000)); // total ini adalah 1 detik
+			// console.log("waktuSekarang = "+waktuSekarang);
+			// console.log("waktuUltah = "+waktuUltah);
+			// console.log("selisih = "+selisih);
+			// console.log("hari = "+hari);
+			// console.log("jam = "+jam);
+			// console.log("menit = "+menit);
+			// console.log("detik = "+detik);
+			const dptknH1ke2=document.getElementsByTagName("h1")[1];
+			dptknH1ke2.innerText=hari+" hari "+jam+" jam "+menit+" menit "+detik+" detik ";
+			if(selisih<=0){
+				clearInterval(HitungMundur);
+				dptknH1ke2.innerText="Selamat Berulang Tahun 🥳🥳🥳"
+			}
+		},1000);
+
+	</script>
+</html>

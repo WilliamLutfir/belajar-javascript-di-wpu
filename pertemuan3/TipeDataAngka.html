@@ -1,0 +1,47 @@
+<html lang="id">
+	<head>
+		<title>Tipe Data Angka</title>
+	</head>
+	<body>
+		<h1>Tipe Data Angka</h1>
+		<p>"Angka didalam bahasa pemrograman JavaScript adalah keseksamaan ganda, angka berkoma berukuran 64-bit berformat nilai IEEE 754."</p>
+		<p>Jenis angka didalam bahasa pemrograman JavaScript :</p>
+		<script>
+			let angka=9999999999999999;
+			let phi=3.14285714;
+			let berkoma=3.12345678910111213;
+			console.log("angka=9999999999999999, menjadi :");
+			console.log(angka);
+			console.log("phi="+phi);
+			console.log(berkoma);
+			console.log("0.2 + 0.1 = "+(0.2+0.1));
+			console.log(123e-5+" == 123e-5");
+			console.log(-0.52);
+			console.log(022);
+			console.log(0xFF);
+			console.log(2/0);
+			console.log(-2/0);
+			console.log(0/0);
+			console.log(100/"apel");
+			console.log(100/"10");
+		</script>
+		<ol>
+			<li>Angka Bilangan Bulat, contohnya 10, 1500, 123456 -> <b>akurat sampai 15 digit, jika lebih dari 15 digit akan dibulatkan</b>.</li>
+			<li>Angka Bilangan Pecahan, contohnya 3.14 ; 0.5 ; 100.00 -> <b>angka dibelakang koma, maksimal dpt menyimpan 15 digit dibelakang koma. ; hati-hati dalam menjumlahkan bilangan pecahan karena tidak terlalu akurat</b>.</li>
+			<li>Eksponen, contohnya 123e5/12300000 ; 123e-5/0.00123</li>
+			<li>Angka Bilangan Negatif, contohnya -25, -0.52</li>
+		</ol>
+		<p>Pembagian segmen dari 64-bit :</p>
+		<p><img src="gmbr/Segmen64bit.png" alt="Segmen64bit.png" title="Pembagian Segmen Dari 64-bit" height="100px"></p>
+		<p><b>Pada javascript, jangan pernah mengawali angka dengan 0</b>, karena hasilnya terkadang tidak sesuai dengan harapan dari programmer.
+		<br>Dengan menambah angka 0 diawal, maka akan dianggap sebagai bilangan oktal.
+		<br>Dengan menambah angka 0x diawal, maka akan dianggap sebagai bilangan heksadesimal.</p>
+		<p><b>Angka Spesial</b> :</p>
+		<ul>
+			<li>infinity.</li>
+			<li>-infinity.</li>
+			<li>NaN -> Not a Number.</li>
+		</ul>
+		<p><b>Hati2 ketika membagi bilangan dengan angka string</b>. Javascript akan menganggap angka string tersebut sebagai sebuah bilangan.</p>
+	</body>
+</html>

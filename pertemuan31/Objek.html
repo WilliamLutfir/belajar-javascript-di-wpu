@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Objek</title>
+		<style>
+			.padding5{
+				padding-left: 5px;
+			}
+		</style>
+		<script>
+			let mahasiswa={
+				nama:"William Lutfir Rahman Harjo",
+				umur:21,
+				ipSem:[3.72,3.85,3.90],
+				alamat:{
+					jalan:"M.Yakub No.182",
+					kota:"Medan",
+					provinsi:"Sumatera Utara",
+					angka:{
+						satu:1,
+						dua:2,
+						tiga:3
+					}
+				},
+				sapa:function(){
+					return "Halo "+this.nama+" Selamat Datang!";
+				}
+			};
+			console.log(mahasiswa.sapa());
+		</script>
+	</head>
+	<body>
+		<h1>Objek</h1>
+		<table border="0" cellpadding="0" cellspacing="0">
+			<tr>
+				<td>Larik</td>
+				<td class="padding5">(secara umum)</td>
+				<td class="padding5">= "Kumpulan nilai, yg memiliki index."</td>
+			</tr>
+			<tr>
+				<td>Objek</td>
+				<td class="padding5">(secara umum)</td>
+				<td class="padding5">= "Kumpulan nilai, yg memiliki nama."</td>
+			</tr>
+			<tr>
+				<td>Objek</td>
+				<td class="padding5">(sadhika galih)</td>
+				<td class="padding5">= "Larik, yg lebih sakti."</td>
+			</tr>
+		</table><br>
+		"Dlm JavaScript, objek adalah rajanya. Jika kamu mengerti tentang objek, kamu memahami JavaScript."
+		<h2>Objek Pd Bahasa Pemrograman Lain</h2>
+		<table border="0" cellpadding="0" cellspacing="0">
+			<tr>
+				<td>PHP</td>
+				<td class="padding5">: Associative Array</td>
+			</tr>
+			<tr>
+				<td>Python</td>
+				<td class="padding5">: Dictionaries</td>
+			</tr>
+			<tr>
+				<td>C</td>
+				<td class="padding5">: Hash Tables</td>
+			</tr>
+			<tr>
+				<td>Java</td>
+				<td class="padding5">: Hash Maps</td>
+			</tr>
+			<tr>
+				<td>Ruby & Perl</td>
+				<td class="padding5">: Hashes</td>
+			</tr>
+		</table>
+		<h2>Kenapa Harus Menggunakan Objek?</h2>
+		<h3>Menyimpan Data Mahasiswa Dgn Variabel (Tdk Disarankn!)</h3>
+		<img src="KnpObjek.png" width="450">
+		<h3>Menyimpan Data Mahasiswa Dgn Larik (Tdk Disarankn!)</h3>
+		<img src="KnpObjek2.png" width="450">
+		<h3>Menyimpan Data Mahasiswa Dgn Objek (Disarankn!)</h3>
+		<img src="KnpObjek3.png" width="450">
+		<h2>Anatomi Objek</h2>
+		<img src="AnatomiObjek.png" width="450"><br><br>
+		<img src="Selanjutnya.png" width="450">
+	</body>
+</html>

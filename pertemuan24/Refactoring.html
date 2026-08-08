@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Refactoring</title>
+	</head>
+	<body>
+		<h1>Refactoring</h1>
+		"Sebuah proses mengubah kode agar menjadi lebih baik tanpa mengubah fungsionalitasnya."
+		<h2>Kenapa Harus Melakukan Refactoring?</h2>
+		<ol>
+			<li>Readability (Mudah dibaca).</li>
+			<li>DRY (Do not Repeat Yourself).</li>
+			<li>Testability (Penulisan kode agar mudah dilakukan pengujian).</li>
+			<li>Performance (Bagaimana menulis kode yg meningkatkan performa dari program).</li>
+			<li>Maintainability (Bagaimana program dpt dgn mudah dikelola/dikembangkan).</li>
+		</ol>
+		<h2>Refactoring Sederhana</h2>
+		<script>
+			let sisiKubus=8,sisiKubus2=3,hasil,ulang=true;
+			function MenjumlahkanVolume2Kubus(x,y){
+				return hasil=(x**3)+(y**3);
+			}
+			console.log("sisiKubus  : "+sisiKubus+"cm");
+			console.log("sisiKubus2 : "+sisiKubus2+"cm");
+			console.log("("+sisiKubus+"^3)+("+sisiKubus2+"^3)="+MenjumlahkanVolume2Kubus(sisiKubus,sisiKubus2)+"cm^3");
+
+			while(ulang){
+				sisiKubus=parseInt(prompt("Selamat Datang Di Aplikasi Penghitung Volume 2 Buah Kubus!\nSilahkan masukkan panjang dari sisi kubus pertama :"));
+				if(isNaN(sisiKubus)){
+					alert("Anda memasukkan karakter/huruf!\nSilahkan masukkan angka!");
+					ulang=confirm("Apakah anda ingin ulangi?");
+					if(ulang==false){break;}else{continue;}
+				}
+				sisiKubus2=parseInt(prompt("Silahkan masukkan panjang dari sisi kubus kedua :"));
+				if(isNaN(sisiKubus2)){
+					alert("Anda memasukkan karakter/huruf!\nSilahkan masukkan angka!");
+					ulang=confirm("Apakah anda ingin ulangi?");
+				}else{
+					alert("Panjang dari sisi kubus pertama : "+sisiKubus+"cm\nPanjang dari sisi kubus kedua     : "+sisiKubus2+"cm\n\n("+sisiKubus+"^3)+("+sisiKubus2+"^3)\n("+sisiKubus**3+"cm^3) + ("+sisiKubus2**3+"cm^3)\n\nTotal volume : "+MenjumlahkanVolume2Kubus(sisiKubus,sisiKubus2)+"cm^3");
+					ulang=confirm("Apakah anda ingin ulangi?");
+				}
+			}
+			alert("Terima Kasih Sudah Menggunakan Aplikasi Ini!\nSampai Jumpa Lagi :D");
+		</script>
+	</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Fungsi Declaration VS Expression</title>
+	</head>
+	<body>
+		<h1>Fungsi Declaration VS Expression</h1>
+		<img src="FungsiDeclarationVSExpression.png" width="500"><br><hr>
+		<img src="FungsiDeclaration.png" width="500"><br><hr>
+		<img src="FungsiExpression.png" width="500">
+		<h1>Apa Perbedaan Diantara Keduanya?</h1>
+		<h2>Fungsi Declaration</h2>
+		<ul>
+			<li>Lebih fleksibel (dpt ditulis dimnapun, karena menerapkn konsep hoisting, fungsi dpt dipanggil sebelum/sesudah fungsi dideklarasi).</li>
+			<li>Lebih mudah dipahami.</li>
+		</ul>
+		<h2>Fungsi Expression</h2>
+		<ul>
+			<li>Harus didefinisikn terlebih dahulu sebelum dipanggil.</li>
+			<li>Lebih powerful : (Sbg closure, Sbg argumen utk fungsi lain).</li>
+			<li>IIFE (Immediately Invoked Function Expression).</li>
+		</ul>
+		<script>
+			let nma=prompt("Silahkan Masukkan Nama Anda :");
+			TampilPesan(nma);
+			function TampilPesan(nama){
+				return alert("Halo "+nama+" Selamat Datang!");
+			}
+			let umr=prompt("Silahkan Masukkan Umur Anda :");
+			let umur=function(umurs){
+				return alert(nma+" Umur "+umurs);
+			}
+			umur(umr);
+		</script>
+	</body>
+</html>

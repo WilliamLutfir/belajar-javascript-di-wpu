@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Membuat Fungsi</title>
+		
+	</head>
+	<body>
+		<h1>Cara Kerja Fungsi</h1>
+		<img src="CaraKerjaFungsi.png" width="500"><br><br>
+		"Fungsi yg baik hanya mengerjakan 1 hal saja, secara spesifik."
+		<h1>Fungsi</h1>
+		<ul>
+			<li>Blok kode yg dibuat utk melakukan tugas yg spesifik.</li>
+			<li>Dpt dipanggil berulang kali.</li>
+			<li>Memudahkn penelusuran.</li>
+			<li>Reusability.</li>
+		</ul>
+		<h1>Menjumlahkan Volume 2 Buah Kubus</h1>
+		<ol>
+			<li>Ketahui sisi masing" kubus.</li>
+			<li>Hitung volume masing" kubus.</li>
+			<li>Jumlahkan hasilnya.</li>
+			<li>Kembalikan nilai jawabannya.</li>
+		</ol>
+		<script>
+			let sisiKubus=8,sisiKubus2=3,hasil,ulang=true;
+			function MenjumlahkanVolume2Kubus(x,y){
+				return hasil=(x**3)+(y**3);
+			}
+			console.log("sisiKubus  : "+sisiKubus+"cm");
+			console.log("sisiKubus2 : "+sisiKubus2+"cm");
+			console.log("("+sisiKubus+"^3)+("+sisiKubus2+"^3)="+MenjumlahkanVolume2Kubus(sisiKubus,sisiKubus2)+"cm^3");
+
+			while(ulang){
+				sisiKubus=parseInt(prompt("Selamat Datang Di Aplikasi Penghitung Volume 2 Buah Kubus!\nSilahkan masukkan panjang dari sisi kubus pertama :"));
+				if(isNaN(sisiKubus)){
+					alert("Anda memasukkan karakter/huruf!\nSilahkan masukkan angka!");
+					ulang=confirm("Apakah anda ingin ulangi?");
+					if(ulang==false){break;}else{continue;}
+				}
+				sisiKubus2=parseInt(prompt("Silahkan masukkan panjang dari sisi kubus kedua :"));
+				if(isNaN(sisiKubus2)){
+					alert("Anda memasukkan karakter/huruf!\nSilahkan masukkan angka!");
+					ulang=confirm("Apakah anda ingin ulangi?");
+				}else{
+					alert("Panjang dari sisi kubus pertama : "+sisiKubus+"cm\nPanjang dari sisi kubus kedua     : "+sisiKubus2+"cm\n\n("+sisiKubus+"^3)+("+sisiKubus2+"^3)\n("+sisiKubus**3+"cm^3) + ("+sisiKubus2**3+"cm^3)\n\nTotal volume : "+MenjumlahkanVolume2Kubus(sisiKubus,sisiKubus2)+"cm^3");
+					ulang=confirm("Apakah anda ingin ulangi?");
+				}
+			}
+			alert("Terima Kasih Sudah Menggunakan Aplikasi Ini!\nSampai Jumpa Lagi :D");
+		</script>
+		<h1>Cara Membuat Fungsi</h1>
+		<ol>
+			<li><img src="CaraMembuatFungsi.png" width="500"></li>
+			<li><img src="CaraMembuatFungsi2.png" width="500"></li>
+			<li><img src="CaraMembuatFungsi3.png" width="500"></li>
+			<li><img src="CaraMembuatFungsi4.png" width="500"></li>
+		</ol>
+	</body>
+</html>

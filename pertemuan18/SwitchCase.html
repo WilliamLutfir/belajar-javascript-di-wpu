@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<title>Switch Case</title>
+		<script>
+			// let angka=parseInt(prompt("Silahkan Masukkan Angka :"));
+			// switch(angka){
+			// 	case 1:
+			// 		alert("Anda memasukkan angka "+angka+".");
+			// 		break;
+			// 	case 2:
+			// 		alert("Anda memasukkan angka "+angka+".");
+			// 		break;
+			// 	case 3:
+			// 		alert("Anda memasukkan angka "+angka+".");
+			// 		break;
+			// 	default:
+			// 		alert("Anda tidak memasukkan angka 1, 2, atau 3!");
+			// 		break;
+			// }
+			let minuman;
+			let ulang=true;
+			while(ulang){
+				minuman=parseInt(prompt("Selamat Datang Di Mesin Minuman!\nSilahkan Pilih Minuman Anda :\n1. Coca-Cola\n2. Sprite\n3. Pocari Sweat\n4. Fanta\n5. Pepsi"));
+				switch(minuman){
+					case 1:
+						alert("Anda memilih minuman nomor "+minuman+". Coca-Cola.\nSilahkan ambil minuman anda dibawah mesin!\n\nTerima kasih, sampai jumpa lagi :D");
+						break;
+					case 2:
+						alert("Anda memilih minuman nomor "+minuman+". Sprite.\nSilahkan ambil minuman anda dibawah mesin!\n\nTerima kasih, sampai jumpa lagi :D");
+						break;
+					case 3:
+						alert("Anda memilih minuman nomor "+minuman+". Pocari Sweat.\nSilahkan ambil minuman anda dibawah mesin!\n\nTerima kasih, sampai jumpa lagi :D");
+						break;
+					case 4:
+						alert("Anda memilih minuman nomor "+minuman+". Fanta.\nSilahkan ambil minuman anda dibawah mesin!\n\nTerima kasih, sampai jumpa lagi :D");
+						break;
+					case 5:
+						alert("Anda memilih minuman nomor "+minuman+". Pepsi.\nSilahkan ambil minuman anda dibawah mesin!\n\nTerima kasih, sampai jumpa lagi :D");
+						break;
+					default:
+						alert("Anda salah memasukkan nomor minuman!");
+						break;
+				}
+				ulang=confirm("Apakah anda ingin ulangi?");
+			}
+			
+			
+		</script>
+	</head>
+	<body>
+		<h1>Switch Case</h1>
+		Keyword Pengkondisian/Percabangan :
+		<ul>
+			<li>if</li>
+			<li>if/else</li>
+			<li>if/else if/else</li>
+			<li>switch case</li>
+		</ul>
+		Struktur Pengkondisian/Percabangan else if :<br><br>
+		<img src="StrukturElseIf2.png" width="350"><br><br>
+		Struktur Pengkondisian/Percabangan switch case :<br><br>
+		<img src="StrukturSwitchCase.png" width="350"><br><br>
+	</body>
+</html>

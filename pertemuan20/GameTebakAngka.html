@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Game Tebak Angka</title>
+		<script>
+			let pemain,komp,hasil,nyawa,ulang=true;
+			while(ulang){
+				alert("Selamat Datang Di Game Tebak Angka!\nAnda hanya memiliki 5 kesempatan untuk menebak.");
+
+				// Mengambil pilihan komputer
+				// Akan membangkitkan bilangan acak
+				komp=Math.ceil(Math.random()*10);
+
+				for(nyawa=4;nyawa>=0;nyawa-=1){
+					// Mengambil masukan pemain
+					pemain=prompt("Silahkan pilih angka tebakan anda, dari 1-10 : "/*+komp*/);
+
+					// Menentukan aturan game tebak angka
+					if(pemain === null || pemain.trim() === ""){
+						alert("Anda belum memasukkan angka!");
+						break;
+					}else if(isNaN(pemain)){
+						alert("Anda memasukkan huruf, silahkan masukkan angka!");
+						break;
+					}else if((pemain<=0)||(pemain>10)){
+						alert("Angka tebakan dari rentang 1-10!");
+						break;
+					}else if((pemain=pemain.trim())==komp){
+						alert("Angka tebakan anda : "+pemain+"\nAngka yang sebenarnya : "+komp+"\n\nSelamat tebakan anda BENAR!");
+						break;
+					}else if((pemain=pemain.trim())>komp){
+						(nyawa==0)? alert("Angka tebakan anda : "+pemain+" masih terlalu BESAR!\nMaaf kesempatan anda sudah habis!"):alert("Angka tebakan anda : "+pemain+" masih terlalu BESAR!\nKesempatan anda tinggal "+nyawa+"x lagi!")
+					}else if((pemain=pemain.trim())<komp){
+						(nyawa==0)? alert("Angka tebakan anda : "+pemain+" masih terlalu KECIL!\nMaaf kesempatan anda sudah habis!"):alert("Angka tebakan anda : "+pemain+" masih terlalu KECIL!\nKesempatan anda tinggal "+nyawa+"x lagi!")
+					}else{
+						alert("Anda memasukkan pilihan yang salah!");
+						break;
+					}
+				}
+				ulang=confirm("Mau main lagi?");
+			}
+			(pemain === null || pemain.trim() === "")? alert("Terima Kasih Sudah Berkunjung :)"):alert("Terima Kasih Sudah Bermain, Sampai Jumpa Lagi :D")
+		</script>
+	</head>
+	<body>
+		<h1>Game Tebak Angka</h1>
+	</body>
+</html>

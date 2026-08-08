@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<title>Belah Ketupat</title>
+		<script>
+			let a,b,c,d,e,f;
+			let n=10;
+			let wdh="",wdh2="";
+			// Segitiga Sama Kaki
+			for(a=1;a<=n;a+=1){
+				for(b=n-1;b>=a;b-=1){
+					wdh+=' ';
+				}
+				for(c=1;c<=(2*a-1);c+=1){
+					wdh+='*';
+				}
+				wdh+='\n';
+			}
+			// Segitiga Sama Kaki Terbalik
+			for(d=1;d<=n-1;d+=1){
+				for(e=1;e<=d;e+=1){
+					wdh2+=' ';
+				}
+				for(f=n-2;f>=(2*d-n);f-=1){
+					wdh2+='*';
+				}
+				wdh2+='\n';
+			}
+			console.log(wdh+wdh2);
+		</script>
+	</head>
+	<body>
+		<h1>Belah Ketupat</h1>
+	</body>
+</html>

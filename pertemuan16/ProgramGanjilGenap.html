@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<title>Program Ganjil Genap</title>
+		<script>
+			while (true) {
+			  let userInput = prompt("Masukkan angka:");
+
+			  // Periksa apakah input kosong atau hanya berisi spasi
+			  if (userInput === null || userInput/*.trim()*/ === "") {
+			    alert("Input tidak boleh kosong. Silakan masukkan angka lagi.");
+			    continue;
+			  }
+
+			  // Periksa apakah input adalah angka yang valid
+			  let number = parseInt(userInput);
+			  if (isNaN(number)) {
+			    alert("Input harus berupa angka. Silakan masukkan angka lagi.");
+			    continue;
+			  }
+
+			  // Periksa apakah angka ganjil atau genap
+			  if (number % 2 === 0) {
+			    alert(number + " adalah bilangan genap.");
+			  } else {
+			    alert(number + " adalah bilangan ganjil.");
+			  }
+
+			  break;
+			}
+		</script>
+	</head>
+	<body>
+		<h1>Program Ganjil Genap</h1>
+	</body>
+</html>

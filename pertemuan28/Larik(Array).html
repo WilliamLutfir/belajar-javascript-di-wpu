@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Larik (Array)</title>
+	</head>
+	<body>
+		<h1>Larik (Array)</h1>
+		Secara Umum :<br>
+		"Susunan sistematis dari objek2 yg serupa."<br><br>
+		Pemrograman :<br>
+		"Tipe data yg digunakn utk mendeskripsikn kumpulan elemen (nilai/variabel), yg setiap elemennya memiliki index."<br><br>
+		Sandhika Galih :<br>
+		"Array adalah variabel yg lebih sakti, karena dpt menampung lebih dari satu nilai."
+		<script>
+			let hari=["Senin","Selasa","Rabu","Kamis","Juma'at","Sabtu","Minggu"];
+			console.log(hari);
+			console.log("");
+		</script>
+		<h2>Kenapa Butuh Larik (Array)?</h2>
+		<ul>
+			<li>Mempermudah pengelolaan nilai/value/data (dlm hal penelusuran & pencarian).</li>
+			<li>Manajemen memori.</li>
+		</ul>
+		<h2>Larik (Array)</h2>
+		<ul>
+			<li>Variabel jamak, yg mempunyai banyak elemen & diacu dgn nama yg sama.</li>
+			<li>Kumpulan pasangan key & nilai (key & value pair).</li>
+			<li>Key adalah index pd larik dgn tipe integer yg dimulai dari 0.</li>
+			<li>Larik pd Javascript bertipe object.</li>
+			<li>Larik pd Javascript memiliki function/method length utk menghitung jumlah elemen didlmnya.</li>
+			<li>Elemen pd larik boleh memiliki tipe data yg berbeda.</li>
+		</ul>
+		<img src="Key&ValuePair.png" width="500"><br>
+		<h2>Apa Selanjutnya?</h2>
+		<ul>
+			<li>Mengelola isi larik.</li>
+			<li>Menelusuri larik dgn looping.</li>
+			<li>Method pd larik.</li>
+			<li>Studi kasus.</li>
+		</ul>
+		<script>
+			let hewan=["Kucing","Kelinci","Monyet","Panda","Koala","Sapi"];
+			console.log(hewan);
+			console.log(hewan[3]);
+			console.log("Larik pd Javascript bertipe '"+(typeof(hewan))+"'");
+			console.log("Panjang dari larik hewan adalah "+(hewan.length));
+			let halo=function(){
+				return alert("Halo Dunia!");
+			}
+			function halo2() {
+				return alert("Halo Dunia2!");
+			}
+			let larik=["Teks",1,true,halo,halo2(),[1,2,3,[4,5,6]]];
+			console.log(larik[5][1]);
+			console.log(larik[5][3][1]);
+		</script>
+	</body>
+</html>

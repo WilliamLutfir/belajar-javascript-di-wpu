@@ -1,0 +1,139 @@
+<html lang="id">
+	<head>
+		<title>Operator</title>
+		<style>
+			div {display: inline;}
+		</style>
+		<script>
+			console.log("===Operator Aritmatika===");
+			console.log("5 + 10 = "+(5+10));
+			console.log("10 / 5 = "+(10/5));
+			console.log("10 % 5 = "+(10%5));
+			console.log("10 % 3 = "+(10%3));
+			console.log("");
+			console.log("Javascript menerapkan urutan operasi matematika (operator precedence).");
+			console.log("Ku Ka Ba Ta Ku");
+			console.log("() *  /  +  -");
+			console.log("1 + 2 * 3 - 4 = "+(1+2*3-4));
+			console.log("(1 + 2) * 3 - 4 = "+((1+2)*3-4));
+			console.log("");
+			console.log("===Operator Penugasan (Assignment)===");
+			console.log("Operator penugasan ditandai dengan tanda '=' ");
+			console.log("Operator penugasan :");
+			console.log("=, +=, -=, *=, /=, %=");
+			let x=10;
+			console.log("x = "+x);
+			x=200;
+			console.log("x = "+x);
+			x+=5;
+			console.log("x = "+x);
+			console.log("");
+			console.log("===Operator Perbandingan===");
+			console.log("Operator Perbandingan :");
+			console.log("== -> sama dengan");
+			console.log("!= -> tdk sama dengan");
+			console.log("=== -> strict sama dengan");
+			console.log("!== -> strict tdk sama dengan");
+			console.log("> --> lebih besar dari");
+			console.log("< --> lebih kecil dari");
+			console.log(">= --> lebih besar sama dengan");
+			console.log("<= --> lebih kecil sama dengan");
+			console.log("");
+			console.log("Operator ini akan menghasilkan nilai boolean.");
+			console.log("x == 205");
+			console.log(x==205);
+			console.log("x == 200");
+			console.log(x==200);
+			console.log("");
+			console.log("x != 205");
+			console.log(x!=205);
+			console.log("x != 200");
+			console.log(x!=200);
+			console.log("");
+			console.log("x == string 205");
+			console.log(x=="205");
+			console.log("x === string 205");
+			console.log(x==="205");
+			console.log("");
+			console.log("===Operator Logika===");
+			console.log("Operator logika :");
+			console.log("&& , ||, !");
+			x=12;
+			console.log("x = "+x);
+			console.log("("+x+"%2==0)&&("+x+"<12)");
+			console.log((x%2==0)&&(x<12));
+			console.log("("+x+"%2==0)&&("+x+"<=12)");
+			console.log((x%2==0)&&(x<=12));
+			console.log("");
+			console.log("!("+x+"<=12)");
+			console.log(!(x<=12));
+			console.log("");
+			console.log("===Operator String===");
+			console.log("Operator string :");
+			console.log("+");
+			console.log("");
+			a="apel";
+			b="pen";
+			console.log("a = "+a);
+			console.log("b = "+b);
+			console.log("a+b = "+a+" "+b);
+			console.log("");
+			console.log("10 + str 10");
+			console.log("'"+10+"10'");
+			console.log("str 10 + 10");
+			console.log("'10"+10+"'");
+			console.log("");
+			console.log("10 + 10 + str 10");
+			console.log(10+10+"10'");
+			console.log("str 10 + 10 + 10");
+			console.log("'10"+10+10+"'");
+			console.log("");
+			console.log("===Operator typeof===");
+			console.log("Digunakan utk mengecek tipedata");
+			console.log("Contoh : typeof(operand)");
+			console.log("");
+			console.log("typeof(x)");
+			console.log(typeof(x));
+			console.log("");
+			console.log("typeof(a)");
+			console.log(typeof(a));
+			console.log("");
+			console.log("typeof(true)");
+			console.log(typeof(true));
+			console.log("");
+			console.log("===Operator Kondisional/Ternary===");
+			console.log("("+x+"%2==0)?"+"'genap'"+":"+"'ganjil'");
+			console.log((x%2==0)?"genap":"ganjil");
+		</script>
+	</head>
+	<body>
+		<h1>Operator</h1>
+		<p>"Operator dalam javascript adalah sebuah simbol yang digunakan untuk melakukan operasi."</p>
+		<p>Ada beberapa jenis operator pada javascript :</p>
+		<ol>
+			<li>Aritmatika.--->(termasuk operator <div style="color: blue; font-weight: bold;">binary</div>)</li>
+			<li>Penugasan.---->(termasuk operator <div style="color: blue; font-weight: bold;">binary</div>)</li>
+			<li>Perbandingan.->(termasuk operator <div style="color: blue; font-weight: bold;">binary</div>)</li>
+			<li>Logika.------->(termasuk operator <div style="color: blue; font-weight: bold;">binary</div>)</li>
+			<li>String.------->(termasuk operator <div style="color: blue; font-weight: bold;">binary</div>)</li>
+			<li>Kondisional.-->(termasuk operator <div style="color: orange; font-weight: bold;">ternary</div>)</li>
+			<li>typeof.------->(termasuk operator <div style="color: red; font-weight: bold;">unary</div>)</li>
+		</ol>
+		<h2>Operator binary</h2>
+		Operator yang membutuhkan 2 operand.<br>
+		Contoh : <br>
+		<div style="color: green; font-weight: bold;">operand1</div> <div style="color: blue; font-weight: bold;">operator</div> <div style="color: darkgreen; font-weight: bold;">operand2</div> <br>
+		Operator aritmatika : <br>
+		<b>+</b>, <b>-</b>, <b>*</b>, <b>/</b>, <b>%</b>
+		<h2>Operator unary</h2>
+		Operator yang membutuhkan hanya 1 operand.<br>
+		Contoh : <br>
+		<div style="color: red; font-weight: bold;">operator</div> <div style="color: green; font-weight: bold;">operand</div> <br>
+		atau <br>
+		<div style="color: green; font-weight: bold;">operand</div> <div style="color: red; font-weight: bold;">operator</div>
+		<h2>Operator ternary</h2>
+		Operator yang membutuhkan 3 operand.<br>
+		Contoh : <br>
+		(<span style="color: blue;font-weight: bold;">kondisi</span>) ? <span style="color: green;font-weight: bold;">benar</span> : <span style="color: red;font-weight: bold;">salah</span>
+	</body>
+</html>

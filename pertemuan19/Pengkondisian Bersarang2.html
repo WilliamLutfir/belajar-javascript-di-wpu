@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<title>Pengkondisian Bersarang</title>
+		<script>
+			let brs,klm,brs2,klm2,brs3,klm3,klm3_1,brs4,klm4,klm4_1;
+			let n=10;
+			let wdh="",wdh2="",wdh3="",wdh4="";
+			// Segitiga Siku2 (L)
+			for(brs=1;brs<=n;brs+=1){
+				for(klm=1;klm<=brs;klm+=1){
+					wdh+='*';
+				}
+				wdh+='\n';
+			}
+			// Segitiga Siku2 (r)
+			for(brs2=1;brs2<=(n-1);brs2+=1){
+				for(klm2=(n-1);klm2>=brs2;klm2-=1){
+					wdh2+='*';
+				}
+				wdh2+='\n';
+			}
+			console.log(wdh+wdh2);
+			// Segitiga Siku2 (_|)
+			for(brs4=1;brs4<=n;brs4+=1){
+				for(klm4=n;klm4>=brs4+1;klm4-=1){
+					wdh4+=' ';
+				}
+				for(klm4_1=1;klm4_1<=brs4;klm4_1+=1){
+					wdh4+='*';
+				}
+				wdh4+='\n';
+			}
+			// Segitiga Siku2 (7)
+			for(brs3=1;brs3<=n-1;brs3+=1){
+				for(klm3=1;klm3<=brs3;klm3+=1){
+					wdh3+=' ';
+				}
+				for(klm3_1=n-1;klm3_1>=brs3;klm3_1-=1){
+					wdh3+='*';
+				}
+				wdh3+='\n';
+			}
+			console.log(wdh4+wdh3);
+		</script>
+	</head>
+	<body>
+		<h1>Pengkondisian Bersarang</h1>
+	</body>
+</html>

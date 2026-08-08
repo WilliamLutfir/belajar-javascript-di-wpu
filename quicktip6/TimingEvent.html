@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Timing Event / Timing Function</title>
+		<style>
+			button{
+				cursor: pointer;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Timing Event / Timing Function</h1>
+		<p>Timing Event / Timing Function digunakn utk mengatur kapan menjalnkn kode pd program kita. Dgn menggunakn ini kita dpt memanipulasi waktu eksekusi pd program kita.</p>
+		<p>Terdpt 2 fungsi yg dpt digunakn :</p>
+		<ul>
+			<li>setTimeout()</li>
+			<li>setInterval()</li>
+		</ul>
+		<h2>setTimeout()</h2>
+		<p>setTimeout() digunakn ketika ingin menjlnkn kode setelah menunggu sejumlah waktu tertentu.</p>
+		<p>setTimeout() memiliki 2 parameter -> setTimeout((FungsiYgAkanDijlnkn-TanpaKurungBuka&Tutup) , Waktu(ms))</p>
+		<button>Berhenti setTimeout!</button>
+		<h2>setInterval()</h2>
+		<p>setInterval() digunakn ketika ingin menjlnkn sebuah blok kode program secara berulang-ulang. Dpt dilakukan secara terus-menerus atau sampai waktu tertentu.</p>
+		<button>Berhenti setInterval!</button>
+	</body>
+	<script>
+		// window.setTimeout() -> Fungsi ini merupakan event bagian dari objek window.
+		// window.setInterval() -> Fungsi ini merupakan event bagian dari objek window.
+
+		// setTimeout()
+		function TampilkanPesan() {
+			console.log("William Lutfi");
+		}
+		setTimeout(TampilkanPesan,1000);
+
+		setTimeout(function(){console.log("Rahman Harjo")},2000);
+
+		let tesSetTimeout=setTimeout(function(){console.log("Halo Dunia!")},5000);
+		const dptknTombol=document.getElementsByTagName('button')[0];
+		dptknTombol.addEventListener("click",function(){
+			clearTimeout(tesSetTimeout);
+			console.log("Berhasil Berhentikan setTimeout!");
+		});
+
+		// setInterval()
+		// setInterval(function(){console.log("Hai")},5000);
+		let tesSetInterval=setInterval(function(){console.log("Hai")},5000);
+		const dptknTombol2=document.getElementsByTagName('button')[1];
+		dptknTombol2.addEventListener("click",function(){
+			clearInterval(tesSetInterval);
+			console.log("Berhasil Berhentikan setInterval!");
+		});
+	</script>
+</html>

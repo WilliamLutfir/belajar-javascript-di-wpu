@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<title>Latihan Pengkondisian/Percabangan</title>
+		<script>
+			let jmlhBecak=10;
+			let becakBeroperasi=6;
+			let noBecakLembur=8,noBecakLembur2=10,noBecakLembur3=5;
+			let noBecak=1;
+			// Versi-Ku
+			// for(noBecak;noBecak<=jmlhBecak;noBecak+=1){
+			// 	if(noBecak===noBecakLembur){
+			// 		console.log("Becak No. "+noBecak+" sdg lembur.");
+			// 	}else if(noBecak>becakBeroperasi){
+			// 		console.log("Becak No. "+noBecak+" sdg tdk beroperasi.");
+			// 	}else{
+			// 		console.log("Becak No. "+noBecak+" beroperasi dgn baik.");
+			// 	}
+			// }
+			// Versi-Pak Dika
+			// for(noBecak;noBecak<=jmlhBecak;noBecak+=1){
+			// 	if(noBecak<=becakBeroperasi){
+			// 		console.log("Becak No. "+noBecak+" beroperasi dgn baik.");
+			// 	}else if(noBecak===noBecakLembur){
+			// 		console.log("Becak No. "+noBecak+" sdg lembur.");
+			// 	}else{
+			// 		console.log("Becak No. "+noBecak+" sdg tdk beroperasi.");
+			// 	}
+			// }
+			// ==============================================================
+			// Versi-Ku
+			// for(noBecak;noBecak<=jmlhBecak;noBecak+=1){
+			// 	if(noBecak<=becakBeroperasi){
+			// 		if(noBecak===noBecakLembur3){
+			// 			console.log("Becak No. "+noBecak+" sdg lembur.");
+			// 		}
+			// 		console.log("Becak No. "+noBecak+" beroperasi dgn baik.");
+			// 	}else if(noBecak===noBecakLembur||noBecak===noBecakLembur2){
+			// 		console.log("Becak No. "+noBecak+" sdg lembur.");
+			// 	}else{
+			// 		console.log("Becak No. "+noBecak+" sdg tdk beroperasi.");
+			// 	}
+			// }
+			// Versi-Pak Dika
+			for(noBecak;noBecak<=jmlhBecak;noBecak+=1){
+				if(noBecak<=becakBeroperasi && noBecak!==noBecakLembur3){
+					console.log("Becak No. "+noBecak+" beroperasi dgn baik.");
+				}else if(noBecak===noBecakLembur||noBecak===noBecakLembur2||noBecak===noBecakLembur3){
+					console.log("Becak No. "+noBecak+" sdg lembur.");
+				}else{
+					console.log("Becak No. "+noBecak+" sdg tdk beroperasi.");
+				}
+			}
+		</script>
+	</head>
+	<body>
+		<h1>Latihan Pengkondisian/Percabangan</h1>
+		
+	</body>
+</html>
